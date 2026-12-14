@@ -1,0 +1,184 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #f0f7f7;
+    color: #203535;
+    line-height: 1.6;
+}
+
+header {
+    background: linear-gradient(135deg, #00897b, #004d55);
+    color: white;
+    text-align: center;
+    padding: 35px 15px;
+    border-radius: 0 0 30px 30px;
+}
+
+.logo {
+    background: white;
+    color: #00897b;
+    width: 65px;
+    height: 65px;
+    border-radius: 18px;
+    font-size: 38px;
+    margin: 0 auto 15px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+header h1 {
+    font-size: 28px;
+    margin-bottom: 5px;
+}
+
+header p {
+    font-size: 14px;
+    opacity: 0.95;
+}
+
+.timing {
+    display: inline-block;
+    background: rgba(255,255,255,0.18);
+    padding: 8px 15px;
+    border-radius: 25px;
+    margin-top: 15px;
+    font-size: 13px;
+}
+
+.container {
+    max-width: 650px;
+    margin: 25px auto;
+    padding: 0 15px;
+}
+
+.card {
+    background: white;
+    padding: 24px;
+    margin-bottom: 20px;
+    border-radius: 18px;
+    border: 1px solid #dcebea;
+    box-shadow: 0 5px 20px rgba(0,77,85,0.07);
+}
+
+.card h2 {
+    color: #00695c;
+    font-size: 21px;
+    margin-bottom: 12px;
+}
+
+.card p {
+    color: #647777;
+    font-size: 14px;
+    margin-bottom: 8px;
+}
+
+.card:first-child {
+    text-align: center;
+}
+
+#currentToken {
+    color: #00897b;
+    font-size: 55px;
+    margin: 10px 0;
+}
+
+label {
+    display: block;
+    font-weight: bold;
+    font-size: 14px;
+    margin-top: 15px;
+    margin-bottom: 7px;
+}
+
+input, select {
+    width: 100%;
+    padding: 14px;
+    border: 1px solid #c7d9d8;
+    border-radius: 10px;
+    background: #f9fcfc;
+    font-size: 16px;
+    color: #203535;
+    outline: none;
+}
+
+input:focus, select:focus {
+    border-color: #00897b;
+    box-shadow: 0 0 0 3px #00897b15;
+}
+
+button {
+    width: 100%;
+    padding: 15px;
+    background: linear-gradient(135deg, #009688, #00796b);
+    color: white;
+    border: none;
+    border-radius: 12px;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    margin-top: 18px;
+}
+
+button:hover {
+    background: #00695c;
+}
+
+button:disabled {
+    opacity: 0.5;
+    cursor: not-allowed;
+}
+
+#bookingResult, #trackingResult {
+    margin-top: 18px;
+    border-radius: 12px;
+    color: #00695c;
+    text-align: center;
+}
+
+#bookingResult:not([hidden]),
+#trackingResult:not(:empty) {
+    background: #e0f2f1;
+    padding: 20px;
+    border: 1px solid #80cbc4;
+}
+
+.card a {
+    display: block;
+    background: #e0f2f1;
+    color: #00695c;
+    text-decoration: none;
+    text-align: center;
+    padding: 14px;
+    border-radius: 10px;
+    font-weight: bold;
+}
+
+footer {
+    text-align: center;
+    background: #004d55;
+    color: white;
+    padding: 25px 15px;
+    font-size: 13px;
+}
+
+@media (max-width: 480px) {
+    header h1 {
+        font-size: 25px;
+    }
+
+    .card {
+        padding: 20px;
+    }
+
+    .container {
+        margin-top: 18px;
+    }
+  }
+  
