@@ -125,3 +125,28 @@ window.addEventListener("storage", updateCurrentToken);
 setInterval(updateCurrentToken, 3000);
 
 updateCurrentToken();
+function shareWhatsApp(token) {
+
+    const queue = getQueue();
+
+    const ahead = Math.max(
+        0, token - queue.currentToken
+    );
+
+    const message =
+        "SMART CARE CLINIC\n\n" +
+        "Token Number: #" + token + "\n" +
+        "Patients Ahead: " + ahead + "\n" +
+        "Estimated Wait: " + (ahead * 5) +
+        " minutes\n\n" +
+        "Demo Booking Only\n\n" +
+        "Clinic App:\n" +
+        "https://kulkarniaarya.github.io/smart-clinic/";
+
+    window.open(
+        "https://wa.me/?text=" +
+        encodeURIComponent(message),
+        "_blank",
+        "noopener"
+    );
+}
