@@ -1,0 +1,102 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Smart Care Clinic</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <div class="logo">✚</div>
+    <h1>Smart Care Clinic</h1>
+    <p>Digital Token & Queue Management</p>
+    <p>Dr. Sharma | MBBS, MD</p>
+    <div class="timing">
+        🕒 10 AM - 1 PM | 5 PM - 8 PM
+    </div>
+</header>
+
+<main class="container">
+
+    <section class="card">
+        <h2>Live Queue Status</h2>
+        <p>Currently Consulting</p>
+        <h1 id="currentToken">#01</h1>
+        <p>Estimated waiting time may vary.</p>
+    </section>
+
+    <section class="card">
+        <h2>Book Your Token</h2>
+        <p>Book from home. Save your time.</p>
+
+        <form id="bookingForm">
+
+            <label>Patient Name</label>
+            <input type="text" id="patientName"
+                placeholder="Enter full name" required>
+
+            <label>Mobile Number</label>
+            <input type="tel" id="mobile"
+                placeholder="Enter mobile number"
+                pattern="[0-9]{10}" maxlength="10" required>
+
+            <label>Reason for Visit</label>
+            <select id="reason" required>
+                <option value="">Select visit type</option>
+                <option>General Check-up</option>
+                <option>Follow-up</option>
+                <option>Consultation</option>
+                <option>Other</option>
+            </select>
+
+            <button type="submit">
+                Book My Token
+            </button>
+
+        </form>
+
+        <div id="bookingResult" hidden></div>
+    </section>
+
+    <section class="card">
+        <h2>Track Your Token</h2>
+        <input type="number" id="trackToken"
+            min="1" placeholder="Enter token number">
+
+        <button type="button" onclick="trackBooking()">
+            Track Status
+        </button>
+
+        <div id="trackingResult"></div>
+    </section>
+
+    <section class="card">
+        <h2>How It Works</h2>
+        <p>1. Book your token online.</p>
+        <p>2. Receive your token number.</p>
+        <p>3. Check your waiting status.</p>
+        <p>4. Visit the clinic when your turn approaches.</p>
+    </section>
+
+    <section class="card">
+        <h2>Clinic Management</h2>
+        <a href="admin.html">
+            Receptionist Dashboard
+        </a>
+    </section>
+
+</main>
+
+<footer>
+    <p>Smart Clinic © 2026</p>
+    <p>Digital Healthcare Solutions</p>
+    <p>Demo only. Do not enter real patient information.</p>
+</footer>
+
+<script src="script.js"></script>
+
+</body>
+</html>
