@@ -1,0 +1,173 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport"
+        content="width=device-width, initial-scale=1.0">
+    <title>Smart Clinic - Admin Dashboard</title>
+    <link rel="stylesheet" href="style.css">
+
+    <style>
+        .stats {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 10px;
+            margin-bottom: 20px;
+        }
+
+        .stat-box {
+            background: white;
+            padding: 15px 5px;
+            text-align: center;
+            border-radius: 12px;
+            border: 1px solid #dcebea;
+        }
+
+        .stat-box h2 {
+            color: #00897b;
+            font-size: 28px;
+        }
+
+        .stat-box p {
+            font-size: 12px;
+        }
+
+        .token-display {
+            font-size: 55px;
+            color: #00897b;
+            font-weight: bold;
+            text-align: center;
+        }
+
+        .patient-row {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 15px 5px;
+            border-bottom: 1px solid #dcebea;
+        }
+
+        .status {
+            background: #fff3cd;
+            color: #856404;
+            padding: 5px 10px;
+            border-radius: 20px;
+            font-size: 12px;
+        }
+
+        .reset-btn {
+            background: #dc3545;
+        }
+
+        .reset-btn:hover {
+            background: #b71c1c;
+        }
+
+        .completed {
+            background: #d1e7dd;
+            color: #146c43;
+        }
+
+        .consulting {
+            background: #cff4fc;
+            color: #087990;
+        }
+    </style>
+</head>
+
+<body>
+
+<header>
+    <div class="logo">✚</div>
+    <h1>Smart Care Clinic</h1>
+    <p>Receptionist Dashboard</p>
+    <div class="timing">
+        Digital Queue Management
+    </div>
+</header>
+
+<main class="container">
+
+    <div class="stats">
+
+        <div class="stat-box">
+            <h2 id="totalPatients">0</h2>
+            <p>Total Tokens</p>
+        </div>
+
+        <div class="stat-box">
+            <h2 id="waitingPatients">0</h2>
+            <p>Waiting</p>
+        </div>
+
+        <div class="stat-box">
+            <h2 id="completedPatients">0</h2>
+            <p>Completed</p>
+        </div>
+
+    </div>
+
+    <section class="card">
+        <h2>Currently Consulting</h2>
+
+        <div class="token-display"
+            id="adminCurrentToken">
+            --
+        </div>
+
+        <p id="nextToken">Next Token: --</p>
+
+        <button id="nextPatientBtn"
+            onclick="nextPatient()">
+            Next Patient →
+        </button>
+    </section>
+
+    <section class="card">
+        <h2>Add Walk-in Patient</h2>
+
+        <p>Generate a token for patients
+            visiting the clinic directly.</p>
+
+        <button onclick="addWalkIn()">
+            + Generate New Token
+        </button>
+
+        <div id="walkInResult"></div>
+    </section>
+
+    <section class="card">
+        <h2>Patient Queue</h2>
+        <div id="patientList">
+            No patients available.
+        </div>
+    </section>
+
+    <section class="card">
+        <h2>Queue Settings</h2>
+
+        <button class="reset-btn"
+            onclick="resetQueue()">
+            Reset Daily Queue
+        </button>
+    </section>
+
+    <section class="card">
+        <a href="index.html">
+            ← Back to Patient App
+        </a>
+    </section>
+
+</main>
+
+<footer>
+    <p>Smart Clinic © 2026</p>
+    <p>Receptionist Management System</p>
+    <p>Demo Only - No Real Patient Data</p>
+</footer>
+
+<script src="admin.js"></script>
+
+</body>
+</html>
