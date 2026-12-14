@@ -61,6 +61,11 @@ document.getElementById("bookingForm")
         <p>Patients Ahead: ${ahead}</p>
         <p>Estimated Wait: ${waitingTime} minutes</p>
         <p>Please save your token number.</p>
+        <button type="button"
+    style="background:#25D366;color:white;"
+    onclick="shareWhatsApp(${token})">
+    Share Token on WhatsApp
+</button>
     `;
 
     this.reset();
